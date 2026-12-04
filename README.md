@@ -20,8 +20,8 @@ This is a prototype for a web app designed to deliver products from a market to 
 1. Download and install python
 2. Clone the repo
    ```sh
-   git clone https://github.com/DarioArzaba/UrbanMobilityWebApp.git
-   cd UrbanMobilityWebApp
+   git clone https://github.com/DarioArzaba/Konekt-Delivery-App-Demo.git
+   cd Konekt-Delivery-App-Demo
    ```
 3. Install python requirements
    ```sh
